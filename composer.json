@@ -1,0 +1,32 @@
+{
+    "name": "rupes/jet-converter",
+    "description": "Old jet converter package",
+    "type": "library",
+    "autoload": {
+        "psr-4": {
+            "Rupes\\JetConverter\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Rupes\\JetConverter\\JetConverterServiceProvider"
+            ]
+        }
+    },
+    "authors": [
+        {
+            "name": "Rupesh Bade"
+        }
+    ],
+    "repositories": [
+        {
+            "type": "path",
+            "url": "./"
+        }
+    ],
+    "require": {
+        "php": "^8.2",
+        "illuminate/support": "^10.0|^11.0|^12.0|^13.0"
+    }
+}
